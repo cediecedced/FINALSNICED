@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Your Name Portfolio</title>
+  <meta name="description" content="About Your Name: background, skills and interests.">
+  <script>
+    /* Set the theme before the page paints so it doesn't flash */
+    try {
+      var t = localStorage.getItem("theme") ||
+        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="avatar" src="images/profile.jpg" alt="" width="46" height="46" data-fallback data-initials="CC">
+        <span>Cedrik Chavez</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <h1 class="page-title">About <span class="gradient-text">Me</span></h1>
+
+    <section class="about-layout" aria-labelledby="bio-heading">
+      <figure>
+        <img class="profile-photo" src="images/profile.jpg" alt="Portrait of Your Name" width="240" height="240" data-fallback data-initials="Your Photo">
+        <figcaption>Cedrik Chavez</figcaption>
+      </figure>
+      <div>
+        <h2 id="bio-heading">Background</h2>
+        <p>an Information Management student with a dedicated focus on software coding and digital technologies. </p>
+      </div>
+    </section>
+
+    <section aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <ul class="chips">
+        <li>HTML</li>
+        <li>ANIMATION</li>
+        <li>CLIPPING</li>
+        <li>YTA</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="interests-heading">
+  <h2 id="interests-heading">Interests</h2>
+  <ul class="interest-bubbles">
+    <li>Gaming</li>
+    <li>Music</li>
+    <li>Anime</li>
+    <li>Coding</li>
+    <li>Digital Art</li>
+  </ul>
+</section>-
+  </main>
+
+  <footer class="site-footer">
+    <p><small>&copy; 2026 Cedrik</small></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
